@@ -14,9 +14,15 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en-IN">
-      <body className="antialiased" dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
-      <Script src="https://cdn.jsdelivr.net/gh/IdeavoAI/ideavo-scripts@latest/scripts/ideavo.min.js" />
-      {children}
+      <body className="antialiased">
+        <Script
+          dangerouslySetInnerHTML={{
+            __html: "document.documentElement.classList.add('js')",
+          }}
+        />
+        {children}
+        <Script src="https://cdn.jsdelivr.net/gh/IdeavoAI/ideavo-scripts@latest/scripts/ideavo.min.js" />
+      </body>
     </html>
   );
 }
