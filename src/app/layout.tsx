@@ -4,7 +4,11 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Nursing Agla Live",
-  description: "Nursing Agla Live — Download the Android app for nursing courses, test series and study materials.",
+  description:
+    "Nursing Agla Live — Download the Android app for nursing courses, test series and study materials.",
+  icons: {
+    icon: "/favicon.ico",
+  },
 };
 
 export default function RootLayout({
