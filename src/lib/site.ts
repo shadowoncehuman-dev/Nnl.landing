@@ -1,10 +1,10 @@
 export const site = {
-  name: "Nursing Alga Next",
-  shortName: "NNL",
+  name: "Nursing Agla Live",
+  shortName: "NAL",
   tagline: "Learn. Practice. Progress.",
   description:
-    "Nursing Alga Next is a nursing learning platform for courses, mock test series, study materials and exam-focused preparation.",
-  url: "https://nursingalganext.com",
+    "Nursing Agla Live is a nursing learning platform for courses, mock test series, study materials and exam-focused preparation.",
+  url: "https://nursingaglalive.com",
   locale: "en_IN",
 } as const;
 

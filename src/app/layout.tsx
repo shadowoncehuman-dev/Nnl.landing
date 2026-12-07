@@ -3,8 +3,8 @@ import Script from "next/script";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Nursing Alga Next",
-  description: "Nursing Alga Next — Download the Android app for nursing courses, test series and study materials.",
+  title: "Nursing Agla Live",
+  description: "Nursing Agla Live — Download the Android app for nursing courses, test series and study materials.",
 };
 
 export default function RootLayout({

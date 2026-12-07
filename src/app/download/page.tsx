@@ -8,7 +8,8 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Download the Android App",
-  description: "Download the Nursing Alga Next Android app for nursing courses, test series and study materials.",
+  description:
+    "Download the Nursing Agla Live Android app for courses, mock tests, study materials and progress tracking. Direct APK download with install guidance.",
   alternates: { canonical: "/download" },
 };
 
@@ -24,7 +25,7 @@ export default function DownloadPage() {
         <div className="grid items-center gap-6 lg:grid-cols-[1fr_0.6fr] lg:gap-8">
           <div>
             <h1 className="mt-0 text-[clamp(2rem,5vw,3.2rem)] leading-[1.05] font-semibold tracking-[-0.04em] text-ink">
-              Download Nursing Alga Next.
+              Download Nursing Agla Live.
             </h1>
             <p className="mt-3 max-w-sm text-[14px] leading-relaxed text-mutedink">
               The Android app includes courses, mock tests, study materials and progress

@@ -14,7 +14,7 @@ export function Footer() {
           <div className="flex items-center gap-2">
             <Smartphone className="size-4" aria-hidden="true" />
             <span className="font-display text-[15px] font-medium text-paper">
-              Nursing Alga <span className="text-teal">Next</span>
+              Nursing Agla <span className="text-teal">Live</span>
             </span>
           </div>
 
@@ -34,7 +34,7 @@ export function Footer() {
           </div>
 
           <p className="mt-2 text-[10px] text-paper/50 sm:mt-0">
-            © {year} Nursing Alga Next. All rights reserved.
+            © {year} Nursing Agla Live. All rights reserved.
           </p>
         </div>
       </div>

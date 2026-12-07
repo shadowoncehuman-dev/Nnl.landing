@@ -5,7 +5,7 @@ import { Smartphone } from "lucide-react";
 export const metadata: Metadata = {
   title: "Student Access",
   description:
-    "Student access to Nursing Alga Next happens inside the Android app.",
+    "Student access to Nursing Agla Live happens inside the Android app.",
   alternates: { canonical: "/login" },
 };
 
@@ -20,7 +20,7 @@ export default function LoginPage() {
               Sign in happens inside the app.
             </h1>
             <p className="mt-3 text-[14px] leading-relaxed text-mutedink">
-              Nursing Alga Next accounts are created and used in the Android application,
+              Nursing Agla Live accounts are created and used in the Android application,
               where your courses, test attempts and progress are stored. This website
               does not collect passwords.
             </p>

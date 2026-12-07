@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const alt =
-  "Nursing Alga Next — structured nursing courses, test series and exam preparation";
+  "Nursing Agla Live — nursing courses, test series and exam preparation";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -61,7 +61,7 @@ export default function OpengraphImage() {
           </div>
           <div style={{ display: "flex", flexDirection: "column" }}>
             <div style={{ color: "#f6f4ee", fontSize: 24, fontWeight: 600 }}>
-              Nursing Alga Next
+              Nursing Agla Live
             </div>
             <div
               style={{

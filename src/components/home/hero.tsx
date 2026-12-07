@@ -24,7 +24,7 @@ export function Hero() {
             </h1>
             <p className="mt-3 max-w-sm text-[14px] leading-relaxed text-mutedink">
               Learn smarter, practice better, and prepare confidently for your nursing
-              career with Nursing Alga Next.
+              career with Nursing Agla Live.
             </p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
               <CtaLink href="/download" variant="primary" size="lg" className="w-full sm:w-auto">

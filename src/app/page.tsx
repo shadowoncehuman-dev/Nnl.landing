@@ -4,8 +4,8 @@ import { Hero } from "@/components/home/hero";
 import { Footer } from "@/components/site/footer";
 
 export const metadata: Metadata = {
-  title: "Nursing Alga Next — Download Android App",
-  description: "Download the Nursing Alga Next Android app for nursing courses, test series and study materials.",
+  title: "Nursing Agla Live — Download Android App",
+  description: "Nursing Agla Live — Download the Android app for nursing courses, test series and study materials.",
   alternates: { canonical: "/" },
 };
 
