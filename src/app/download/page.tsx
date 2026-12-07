@@ -8,8 +8,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Download the Android App",
-  description:
-    "Download the Nursing Agla Live Android app for courses, mock tests, study materials and progress tracking. Direct APK download with install guidance.",
+  description: "Download the Nursing Agla Live Android app for courses, mock tests, study materials and progress tracking. Direct APK download with install guidance.",
   alternates: { canonical: "/download" },
 };
 
@@ -33,8 +32,10 @@ export default function DownloadPage() {
             </p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
               <a
-                href="/"
+                href="/api/download-apk"
                 className={ctaClasses("primary", "lg", "w-full sm:w-auto")}
+                download
+                rel="noopener noreferrer"
               >
                 <Download className="size-4" aria-hidden="true" /> Download Android App
               </a>
@@ -49,8 +50,8 @@ export default function DownloadPage() {
             </div>
           </div>
 
-          <div className="relative lg:pr-6">
-            <Smartphone className="size-8 -rotate-6 text-teal" aria-hidden="true" />
+          <div className="relative lg:pr-8">
+            <Download className="size-8 -rotate-6 text-teal" aria-hidden="true" />
           </div>
         </div>
       </div>
