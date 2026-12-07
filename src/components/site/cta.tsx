@@ -1,15 +1,13 @@
-import Link from "next/link";
-import type { ComponentProps, ReactNode } from "react";
-
 import { cn } from "@/lib/utils";
+import { ReactNode } from "react";
 
-type Variant = "primary" | "accent" | "outline" | "light" | "ghost";
-type Size = "sm" | "md" | "lg";
+export type CtaVariant = "primary" | "accent" | "outline" | "light" | "ghost";
+export type CtaSize = "sm" | "md" | "lg";
 
 const base =
   "group relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full font-medium whitespace-nowrap transition-[background-color,color,border-color,box-shadow,transform] duration-300 ease-out disabled:pointer-events-none disabled:opacity-50";
 
-const variants: Record<Variant, string> = {
+const variants: Record<CtaVariant, string> = {
   primary:
     "bg-ink text-sand shadow-[0_1px_0_rgba(255,255,255,0.12)_inset,0_14px_30px_-18px_rgba(10,22,40,0.9)] hover:bg-royal",
   accent:
@@ -21,13 +19,17 @@ const variants: Record<Variant, string> = {
   ghost: "bg-transparent text-ink hover:bg-ink/[0.05]",
 };
 
-const sizes: Record<Size, string> = {
+const sizes: Record<CtaSize, string> = {
   sm: "h-10 px-4 text-[13px]",
   md: "h-12 px-5 text-sm",
   lg: "h-[54px] px-7 text-[15px]",
 };
 
-export function ctaClasses(variant: Variant = "primary", size: Size = "md", className?: string) {
+export function ctaClasses(
+  variant: CtaVariant = "primary",
+  size: CtaSize = "md",
+  className?: string
+) {
   return cn(base, variants[variant], sizes[size], className);
 }
 
@@ -38,15 +40,14 @@ export function CtaLink({
   size = "md",
   className,
   external,
-  ...props
 }: {
   href: string;
   children: ReactNode;
-  variant?: Variant;
-  size?: Size;
+  variant?: CtaVariant;
+  size?: CtaSize;
   className?: string;
   external?: boolean;
-} & Omit<ComponentProps<typeof Link>, "href" | "className" | "children">) {
+} & React.ComponentProps<"button">) {
   if (external) {
     return (
       <a
@@ -61,32 +62,20 @@ export function CtaLink({
   }
 
   return (
-    <Link href={href} className={ctaClasses(variant, size, className)} {...props}>
+    <a
+      href={href}
+      className={cn(ctaClasses(variant, size, className))}
+    >
       {children}
-    </Link>
+    </a>
   );
 }
 
-export function CtaButton({
-  children,
-  variant = "primary",
-  size = "md",
+export function ArrowGlyph({
   className,
-  ...props
 }: {
-  children: ReactNode;
-  variant?: Variant;
-  size?: Size;
   className?: string;
-} & ComponentProps<"button">) {
-  return (
-    <button className={ctaClasses(variant, size, className)} {...props}>
-      {children}
-    </button>
-  );
-}
-
-export function ArrowGlyph({ className }: { className?: string }) {
+}) {
   return (
     <svg
       viewBox="0 0 20 20"
@@ -107,6 +96,3 @@ export function ArrowGlyph({ className }: { className?: string }) {
     </svg>
   );
 }
-
-export type CtaVariant = Variant;
-export type CtaSize = Size;
